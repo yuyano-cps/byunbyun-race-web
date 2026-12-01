@@ -1,5 +1,5 @@
 /* いちど開いたデータを端末に保存し、次からは通信なしでも遊べるようにする（Web版用） */
-const CACHE = 'byunbyun-715b8ceca2';
+const CACHE = 'byunbyun-7164cd2501';
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './audio/manifest.json']).catch(() => { }))); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => { const r = e.request; if (r.method !== 'GET' || new URL(r.url).origin !== location.origin) return;
