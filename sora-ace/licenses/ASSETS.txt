@@ -1,0 +1,26 @@
+そらの えーす で使用している素材と、機体の資料
+
+■ 3Dモデル（戦闘機・軍艦・地上部隊・基地・木・雲）
+  すべてこのアプリのためにプログラムで作った自作の形（src/aircraft.js, src/targets.js, src/terrain.js, src/atmosphere.js）。
+  市販・配布されている3Dモデルや図面は、取り込みも写し取りもしていない。
+
+■ 戦闘機の寸法（形の参考）
+  F-15 型の公表されている寸法を使用：全長 19.44m・翼幅 約13m・高さ 5.6m
+    米空軍州兵 第104戦闘航空団 F-15 Eagle Fact Sheet
+    https://www.104fw.ang.af.mil/About/Fact-Sheets/Article/3409364/f-15-eagle/
+  主翼の前縁の後退角 45度、双尾翼などの構成
+    https://www.globalsecurity.org/military/systems/aircraft/f-15-design.htm
+  寸法以外の細部は一般的な知識による再現で、図面との照合はしていない。
+  実在の国籍マーク・部隊章・メーカー名・商標・機体名は、画面にも機体にも入れていない。
+
+■ 地面の写真素材（assets/tex/*.jpg）
+  Poly Haven  https://polyhaven.com  — ライセンス: CC0（パブリックドメイン）
+  sparse_grass / gravel_floor / coast_sand_01 を縮小したもの（apps/race-byunbyun と同じファイル）
+
+■ 音
+  すべて Web Audio で合成。録音素材は使っていない。
+
+■ プログラム
+  three.js 0.170.0（MIT License） — three.js-LICENSE.txt
+
+このアプリは、エースコンバットシリーズおよびその権利者とは関係がない。同シリーズの画像・音・文章・ロゴは使用していない。
