@@ -1,7 +1,7 @@
 そらの えーす で使用している素材と、機体の資料
 
 ■ 3Dモデル（戦闘機・軍艦・地上部隊・基地・木・雲）
-  すべてこのアプリのためにプログラムで作った自作の形（src/aircraft.js, src/targets.js, src/terrain.js, src/atmosphere.js）。
+  すべてこのアプリのためにプログラムで作った自作の形（src/aircraft.js, src/plane-*.js, src/targets.js, src/terrain.js, src/atmosphere.js）。
   市販・配布されている3Dモデルや図面は、取り込みも写し取りもしていない。
 
 ■ 戦闘機の寸法（形の参考）
@@ -10,12 +10,25 @@
     https://www.104fw.ang.af.mil/About/Fact-Sheets/Article/3409364/f-15-eagle/
   主翼の前縁の後退角 45度、双尾翼などの構成
     https://www.globalsecurity.org/military/systems/aircraft/f-15-design.htm
+  ステルス機（F-22 型）：全長 18.92m・翼幅 13.56m・高さ 5.08m
+    米空軍 F-22 Raptor Fact Sheet（18.9m / 13.6m / 5.1m）
+    https://www.tyndall.af.mil/About/Fact-Sheets/Article/315028/f-22-raptor/
+  鮮やかな色の戦闘機（F-16 型）：全長 15.06m・翼幅 9.96m・高さ 4.9m
+    米空軍 F-16C Fighting Falcon Fact Sheet（14.8m / 9.8m / 4.8m）。モデルは約2%大きい（一般的な知識の数値で作ったため）
+    https://www.shaw.af.mil/About-Us/Fact-Sheets/Display/Article/663884/f-16c-fighting-falcon/
+  青と白の曲技飛行機（T-4 型）：全長 13.0m・翼幅 9.94m・高さ 4.6m
+    航空自衛隊 三沢基地 航空機紹介
+    https://www.mod.go.jp/asdf/misawa/about_base/aircraft/index.html
+    青と白の塗り分けは自作の模様で、実在チームの名前・マーク・正確な塗装は使っていない。
   寸法以外の細部は一般的な知識による再現で、図面との照合はしていない。
   実在の国籍マーク・部隊章・メーカー名・商標・機体名は、画面にも機体にも入れていない。
 
 ■ 地面の写真素材（assets/tex/*.jpg）
   Poly Haven  https://polyhaven.com  — ライセンス: CC0（パブリックドメイン）
   sparse_grass / gravel_floor / coast_sand_01 を縮小したもの（apps/race-byunbyun と同じファイル）
+
+■ えらぶ画面の絵（assets/thumbs/*.jpg）
+  このゲームの画面を撮ったもの。
 
 ■ 音
   すべて Web Audio で合成。録音素材は使っていない。
